@@ -1,32 +1,19 @@
-# HighLevel · Repair visit or replacement quote?
+# HighLevel — Does the caller need a repair or a quote?
 
-**Lead AI Solutions Analyst**
+Work sample for **Lead AI Solutions Analyst** by [Shalaka Deshpande](https://www.linkedin.com/in/shalaka3/)
 
-“My AC stopped working. What would a new one cost?” Booking the wrong team could waste a service visit.
+A broken AC and a question about replacement cost point to two calendars. One clarification can prevent a wasted visit.
 
-[Open the demo](https://shalaka003.github.io/highlevel-intent-routing/) · [One-page brief](brief.pdf) · [Product context](https://help.gohighlevel.com/support/solutions/articles/155000006559-conversation-ai-multi-calendar-booking-setup-guide)
+[Open the demo](https://shalaka003.github.io/highlevel-intent-routing/)  •  [Read the brief](brief.pdf)  •  [Try the sandbox](https://shalaka003.github.io/highlevel-intent-routing/sandbox.html)  •  [Product context](https://help.gohighlevel.com/support/solutions/articles/155000006559-conversation-ai-multi-calendar-booking-setup-guide)
 
-![Booking assistant](preview.png)
+## Try it
 
-## Try each scenario
+Choose **Repair**, then try an unavailable calendar. Compare that handoff with **A person**. The coordinator should receive the original conversation.
 
-- **Repair** • Offer a service visit. Tuesday at 10 am is available. Ask the customer to confirm before booking.
-- **Quote** • Offer an estimate. Wednesday at 2 pm is available. Send the original request to the estimator after confirmation.
-- **Unsure** • Route to staff. Preserve the conversation and wait for a coordinator to accept the handoff.
-- **A person** • Pause the bot. Pass the thread to staffed intake. Keep the request open until a person accepts.
+## Decision rule
 
-## The Ask
+Test ambiguous requests at one agency for two weeks. Allow 14 more days for attendance. Keep the question only if correct visits per lead rise without more abandonment. Stop on any ignored request for a person.
 
-Approve a two-week test on ambiguous requests at one agency. Agency Operations would lead validation. Build approval stays separate.
+---
 
-HighLevel supports multiple calendars and fallback routing. This tests whether one clarification helps when a lead mentions two services.
-
-First tune the existing calendar descriptions. Randomize remaining ambiguous leads by contact. Allow another 14 days for attendance.
-
-**Go / no-go** Keep the question only if correct attended visits per eligible lead rise and abandonment stays flat or falls. Stop immediately on an ignored human request.
-
-**Outcome** Correctly routed visits attended per eligible lead
-
-At Capturely, I built an AI tool that routed support requests and cut median resolution time by 30%.
-
-Independent proposal by [Shalaka Deshpande](https://www.linkedin.com/in/shalaka3/). All examples and thresholds are illustrative. Open index.html locally. The [sandbox](sandbox.html) uses simulated inputs only.
+Independent proposal with simulated examples. To run locally, open `index.html` in a browser.
